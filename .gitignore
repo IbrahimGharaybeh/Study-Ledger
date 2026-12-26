@@ -1,0 +1,16 @@
+# Your own courses, sessions and reports
+/data/
+
+# Python
+.venv/
+__pycache__/
+
+# The built program
+/build/
+/dist/
+/_internal/
+*.exe
+*.zip
+
+# Local shortcuts
+*.lnk
